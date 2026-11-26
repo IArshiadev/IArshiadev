@@ -20,7 +20,7 @@
 - 📚 Improving my knowledge of REST APIs and Django REST Framework
 - 🤝 I enjoy building projects and learning through real-world practice
 - 👨‍💻 All my projects: [github.com/IArshiadev](https://github.com/IArshiadev)
-- 📫 Email: your-email@example.com
+- 📫 Email: none
 - 👬 My brother's GitHub: [github.com/Ilia_devp](https://github.com/Ilia_devp)
 
 ---
